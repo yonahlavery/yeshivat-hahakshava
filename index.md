@@ -6,7 +6,7 @@ hero: true
 
 ## The Yeshiva
 
-Yeshivat HaHakshava is a network of learners interested in listening to texts, not in imposing meaning on them, nor in using them as tools to advance a pre-set agenda. Some of us are clustered in locations such as Jerusalem, California, and New York, and others of us are more remote. That means our programming is both in-person and online. Some students concurrently study at dati leumi, modern orthodox or halakhic egalitarian institutions; others are in the working world.
+Yeshivat HaHakshava is a network of learners interested in listening to texts, not in imposing meaning on them, nor in using them as tools to advance a pre-set agenda. Some of us are clustered in locations such as Jerusalem, California, and New York, and others are more remote. That means our programming is both in-person and online. Some students concurrently study at dati leumi, modern orthodox or halakhic egalitarian institutions; others are in the working world.
 
 ## What Sets Us Apart
 
@@ -16,8 +16,8 @@ Yeshivat HaHakshava is a network of learners interested in listening to texts, n
     <p>Hakshava: a careful method for hearing what the author of a text is actually saying, described below.</p>
   </div>
   <div class="highlight">
-    <h3>Hoshen Mishpat</h3>
-    <p>We teach selected areas of Hoshen Mishpat, a field rarely offered by other programs in our world.</p>
+    <h3>Hoshen Mishpat and Even HaEzer</h3>
+    <p>As part of learning real-life wisdom, we include all areas of halakhah. We offer training and testing in these fields for yadin yadin, and also shiurim for lishmah students.</p>
   </div>
   <div class="highlight">
     <h3>Nistar</h3>
