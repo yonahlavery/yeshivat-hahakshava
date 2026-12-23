@@ -1,7 +1,7 @@
 # Teachers shown on the About page under "Who Teaches".
 # To add a teacher, copy one block (from "- name:" down) and edit it.
 - name: Rav Elisha Ancselovits
-  location: Maalei Gilboa
+  location: Maalei Gilboa and Jerusalem
   bio: >-
     <a href="https://emory.academia.edu/ElishaAncselovits">Rav Elisha</a> has been teaching Torah for decades at a number of Orthodox
     and secular institutions. He is also a fellow at Emory
@@ -10,10 +10,6 @@
     (nicknamed "the method" by his students), has long been an underground
     legend in Torah learning circles.
 
-- name: Rav Daniel Isaac
-  location: Cleveland
-  bio: One of our talmidim vatikim, who gives some of the shiurim. Publications can be found <a href="https://independent.academia.edu/DIsaac">here</a>.
+- name: Other instructors
+  bio: Some shiurim are taught by talmidim vatikim. <a href="https://independent.academia.edu/YonahLaveryYisraeli">Rav Yonah Lavery-Yisraeli</a> is based in Queens. <a href="https://independent.academia.edu/DIsaac">Rav Daniel Isaac</a> is based in Cleveland.
 
-- name: Rav Yonah Lavery-Yisraeli
-  location: Queens
-  bio: One of our talmidim vatikim, who gives some of the shiurim. Publications can be found <a href="https://independent.academia.edu/YonahLaveryYisraeli">here</a>.
